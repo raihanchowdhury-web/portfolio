@@ -1,0 +1,684 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Raihan Chowdhury — Video Editor, Graphic Designer & Social Media Expert based in Bangladesh.">
+<title>Raihan Chowdhury — Creative Portfolio</title>
+
+<!-- Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=Space+Mono:wght@400;700&family=Hind+Siliguri:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- Preloader -->
+<div class="preloader" id="preloader">
+  <div class="preloader-inner">
+    <div class="preloader-logo">RC</div>
+    <div class="preloader-bar"><div class="preloader-fill"></div></div>
+  </div>
+</div>
+
+<!-- Scroll progress -->
+<div class="scroll-progress"></div>
+
+<!-- ===== Navigation ===== -->
+<header class="topbar">
+  <div class="container">
+    <nav class="nav">
+      <a href="#home" class="brand"><span>Raihan</span> Chowdhury</a>
+
+      <div class="nav-links">
+        <a href="#home"   data-i18n="nav_home">Home</a>
+        <a href="#suite"  data-i18n="nav_suite">Services</a>
+        <a href="#work"   data-i18n="nav_work">Work</a>
+        <a href="#about"  data-i18n="nav_about">About</a>
+        <a href="#packages" data-i18n="nav_packages">Packages</a>
+        <a href="#resume" data-i18n="nav_resume">Resume</a>
+        <a href="#contact" data-i18n="nav_contact">Contact</a>
+      </div>
+
+      <div style="display:flex;align-items:center;gap:10px;">
+        <div class="lang-toggle">
+          <button data-lang="en" class="active">EN</button>
+          <button data-lang="bn">বা</button>
+        </div>
+        <button class="nav-toggle" aria-label="Toggle menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<!-- ===== Hero ===== -->
+<section id="home" class="hero">
+  <div class="hero-bg">
+    <div class="hero-orb orb-1"></div>
+    <div class="hero-orb orb-2"></div>
+    <div class="hero-orb orb-3"></div>
+  </div>
+  <div class="container">
+    <div class="hero-grid">
+      <!-- Text -->
+      <div class="hero-text reveal">
+        <div class="hero-badge">
+          <span class="badge-dot"></span>
+          <span data-i18n="hero_badge">Available for Projects</span>
+        </div>
+        <div class="eyebrow" data-i18n="hero_eyebrow">VIDEO &middot; DESIGN &middot; SOCIAL</div>
+        <h1>
+          <span data-i18n="hero_h1_1">Hi, I'm</span><br>
+          <span class="name" data-i18n="hero_h1_2">Raihan</span><br>
+          <span data-i18n="hero_h1_3">Chowdhury</span>
+        </h1>
+        <div class="role-line">
+          <span class="role-static" data-i18n="role_static">I am a</span>
+          <span class="role-rotator">Video Editor</span>
+        </div>
+        <p class="lead" data-i18n="lead">Crafting cinematic stories, bold brand identities, and high-impact social content &mdash; based in Bangladesh, working worldwide.</p>
+        <div class="hero-cta">
+          <a href="#work" class="btn">
+            <svg fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M15 10l4.55 2.275a1 1 0 010 1.45L15 16M5 12h14"/></svg>
+            <span data-i18n="cta_work">View My Work</span>
+          </a>
+          <a href="images/RAIHAN-CHOWDHURY.pdf" download class="btn ghost">
+            <svg fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M4 16v2a2 2 0 002 2h12a2 2 0 002-2v-2M7 10l5 5 5-5M12 15V3"/></svg>
+            <span data-i18n="cta_cv">Download CV</span>
+          </a>
+        </div>
+        <ul class="stats">
+          <li><b data-target="4" data-suffix="+">0+</b><span data-i18n="stat_y">Years Exp.</span></li>
+          <li><b data-target="120" data-suffix="+">0+</b><span data-i18n="stat_p">Projects</span></li>
+          <li><b data-target="35" data-suffix="+">0+</b><span data-i18n="stat_c">Clients</span></li>
+        </ul>
+      </div>
+
+      <!-- Art -->
+      <div class="hero-art">
+        <div class="hero-stage">
+          <!-- floating role cards -->
+          <div class="role-card video">
+            <div class="ic">
+              <svg fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M15 10l4.55 2.275a1 1 0 010 1.45L15 16M5 6h10a2 2 0 012 2v8a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2z"/></svg>
+            </div>
+            <div><span>Video Editor</span><small>Premiere &bull; After Effects</small></div>
+          </div>
+          <div class="role-card design">
+            <div class="ic">
+              <svg fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M7 21a4 4 0 01-4-4V5a2 2 0 012-2h4a2 2 0 012 2v12a4 4 0 01-4 4zm0 0h12a2 2 0 002-2v-4a2 2 0 00-2-2h-2.343M11 7.343l1.657-1.657a2 2 0 012.828 0l2.829 2.829a2 2 0 010 2.828l-8.486 8.485M7 17h.01"/></svg>
+            </div>
+            <div><span>Graphic Designer</span><small>Photoshop &bull; Illustrator</small></div>
+          </div>
+          <div class="role-card social">
+            <div class="ic">
+              <svg fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M17 8h2a2 2 0 012 2v6a2 2 0 01-2 2h-2v4l-4-4H9a2 2 0 01-2-2v-1M15 4H7a2 2 0 00-2 2v6a2 2 0 002 2h2v4l4-4h2a2 2 0 002-2V6a2 2 0 00-2-2z"/></svg>
+            </div>
+            <div><span>Social Media</span><small>Strategy &bull; Content</small></div>
+          </div>
+
+          <!-- portrait -->
+          <div class="portrait-wrap">
+            <div class="portrait-ring"></div>
+            <img src="images/raihan1.png" alt="Raihan Chowdhury" loading="eager" onerror="this.src='images/profile.jpg'">
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Scroll hint -->
+  <div class="hero-scroll-hint">
+    <div class="scroll-mouse"><div class="scroll-wheel"></div></div>
+    <span data-i18n="scroll_hint">scroll</span>
+  </div>
+</section>
+
+<!-- ===== Suite / Services ===== -->
+<section id="suite" class="section alt">
+  <div class="container">
+    <div class="suite-grid">
+      <div class="suite-text reveal">
+        <div class="eyebrow" data-i18n="suite_ey">What I Do</div>
+        <h2 data-i18n="suite_h">Full-Spectrum Creative Suite</h2>
+        <p data-i18n="suite_p">From raw footage to polished broadcast &mdash; I handle every stage of the creative pipeline.</p>
+        <ul class="suite-tags">
+          <li>Video Editing</li><li>Color Grading</li><li>Motion Graphics</li>
+          <li>Thumbnail Design</li><li>Brand Identity</li><li>Social Content</li>
+          <li>YouTube Strategy</li><li>TV Post-Production</li>
+        </ul>
+      </div>
+      <div class="ve-stage reveal">
+        <div class="ve-glow"></div>
+        <div class="ve-card tilt">
+          <img src="images/raihanyoutube.jpg" alt="Video Editor workspace" loading="lazy" onerror="this.style.display='none'">
+          <div class="ve-sheen"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== About ===== -->
+<section id="about" class="section">
+  <div class="container">
+    <div class="section-head reveal">
+      <div class="eyebrow" data-i18n="about_ey">About Me</div>
+      <h2 data-i18n="about_h">Crafting Digital Stories That Move People</h2>
+    </div>
+    <div class="about-wrap">
+      <div class="card reveal">
+        <div class="card-icon-wrap">
+          <svg fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z"/></svg>
+        </div>
+        <h3>Who I Am</h3>
+        <p data-i18n="about_p1">I am <strong>Md. Raihan Chowdhury</strong>, a Bangladeshi multimedia creative with over 4+ years of professional experience in video editing, graphic design, and social-media management.</p>
+        <p data-i18n="about_p2">My work has reached millions of viewers across YouTube, Facebook, and television. I blend technical precision with artistic vision to deliver content that resonates.</p>
+      </div>
+      <div class="card reveal" style="display:flex;flex-direction:column;gap:14px;">
+        <div class="card-icon-wrap">
+          <svg fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2"/></svg>
+        </div>
+        <h3>Quick Facts</h3>
+        <div style="display:flex;flex-direction:column;gap:10px;">
+          <div style="display:flex;justify-content:space-between;font-size:14.5px;"><span style="color:var(--muted);">Location</span><strong>Dhaka, Bangladesh</strong></div>
+          <div style="display:flex;justify-content:space-between;font-size:14.5px;"><span style="color:var(--muted);">Languages</span><strong>Bengali, English</strong></div>
+          <div style="display:flex;justify-content:space-between;font-size:14.5px;"><span style="color:var(--muted);">Primary Tools</span><strong>Premiere Pro, After Effects</strong></div>
+          <div style="display:flex;justify-content:space-between;font-size:14.5px;"><span style="color:var(--muted);">Availability</span><strong style="color:var(--green);">Open to work</strong></div>
+          <div style="display:flex;justify-content:space-between;font-size:14.5px;"><span style="color:var(--muted);">Email</span><a href="mailto:deskraihan@gmail.com" style="color:var(--sky-deep);font-weight:600;">deskraihan@gmail.com</a></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Skills ===== -->
+<section id="skills" class="section alt">
+  <div class="container">
+    <div class="section-head reveal">
+      <div class="eyebrow" data-i18n="skills_ey">Skills</div>
+      <h2 data-i18n="skills_h">Tools &amp; Expertise</h2>
+    </div>
+    <div class="skills-wrap">
+      <!-- Video -->
+      <div class="reveal">
+        <div class="skill-group-title">Video Production</div>
+        <div class="skill-bars">
+          <div class="skill-bar-item">
+            <div class="skill-bar-head"><span>Adobe Premiere Pro</span><span class="skill-pct">95%</span></div>
+            <div class="skill-bar-bg"><div class="skill-bar-fill" data-pct="95"></div></div>
+          </div>
+          <div class="skill-bar-item">
+            <div class="skill-bar-head"><span>After Effects</span><span class="skill-pct">88%</span></div>
+            <div class="skill-bar-bg"><div class="skill-bar-fill" data-pct="88"></div></div>
+          </div>
+          <div class="skill-bar-item">
+            <div class="skill-bar-head"><span>DaVinci Resolve</span><span class="skill-pct">80%</span></div>
+            <div class="skill-bar-bg"><div class="skill-bar-fill" data-pct="80"></div></div>
+          </div>
+          <div class="skill-bar-item">
+            <div class="skill-bar-head"><span>Color Grading</span><span class="skill-pct">85%</span></div>
+            <div class="skill-bar-bg"><div class="skill-bar-fill" data-pct="85"></div></div>
+          </div>
+        </div>
+      </div>
+      <!-- Design -->
+      <div class="reveal">
+        <div class="skill-group-title">Graphic Design</div>
+        <div class="skill-bars">
+          <div class="skill-bar-item">
+            <div class="skill-bar-head"><span>Photoshop</span><span class="skill-pct">92%</span></div>
+            <div class="skill-bar-bg"><div class="skill-bar-fill" data-pct="92"></div></div>
+          </div>
+          <div class="skill-bar-item">
+            <div class="skill-bar-head"><span>Illustrator</span><span class="skill-pct">82%</span></div>
+            <div class="skill-bar-bg"><div class="skill-bar-fill" data-pct="82"></div></div>
+          </div>
+          <div class="skill-bar-item">
+            <div class="skill-bar-head"><span>Canva Pro</span><span class="skill-pct">90%</span></div>
+            <div class="skill-bar-bg"><div class="skill-bar-fill" data-pct="90"></div></div>
+          </div>
+          <div class="skill-bar-item">
+            <div class="skill-bar-head"><span>Figma</span><span class="skill-pct">70%</span></div>
+            <div class="skill-bar-bg"><div class="skill-bar-fill" data-pct="70"></div></div>
+          </div>
+        </div>
+      </div>
+      <!-- Social -->
+      <div class="reveal">
+        <div class="skill-group-title">Social &amp; Strategy</div>
+        <div class="skill-chips">
+          <span class="skill-chip">YouTube SEO</span>
+          <span class="skill-chip">Facebook Ads</span>
+          <span class="skill-chip">Content Calendar</span>
+          <span class="skill-chip">Thumbnail Design</span>
+          <span class="skill-chip">Analytics</span>
+          <span class="skill-chip">Community Mgmt</span>
+          <span class="skill-chip">Short-form Video</span>
+          <span class="skill-chip">Brand Strategy</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Work Gallery ===== -->
+<section id="work" class="section">
+  <div class="container">
+    <div class="section-head reveal">
+      <div class="eyebrow" data-i18n="work_ey">Portfolio</div>
+      <h2 data-i18n="work_h">Selected Work</h2>
+    </div>
+    <div class="work-filters reveal">
+      <button class="chip active" data-cat="all"><span class="dot"></span><span data-i18n="filter_all">All</span></button>
+      <button class="chip" data-cat="design"><span class="dot"></span><span data-i18n="filter_design">Design</span></button>
+      <button class="chip" data-cat="video"><span class="dot"></span><span data-i18n="filter_video">Video</span></button>
+      <button class="chip" data-cat="photo"><span class="dot"></span><span data-i18n="filter_photo">Photo &amp; Social</span></button>
+    </div>
+
+    <div class="work-grid">
+      <!-- YouTube Videos -->
+      <div class="work-item" data-cat="video">
+        <div class="work-media">
+          <iframe src="https://www.youtube.com/embed/O3nDM0Lxs-k" title="Work 1" loading="lazy" allowfullscreen></iframe>
+        </div>
+        <div class="work-body"><span class="work-badge video">Video</span><h4>Cinematic Edit</h4><p>YouTube Production</p></div>
+      </div>
+      <div class="work-item" data-cat="video">
+        <div class="work-media">
+          <iframe src="https://www.youtube.com/embed/0dHqsGgf4f8" title="Work 2" loading="lazy" allowfullscreen></iframe>
+        </div>
+        <div class="work-body"><span class="work-badge video">Video</span><h4>Brand Story</h4><p>Commercial Edit</p></div>
+      </div>
+      <div class="work-item" data-cat="video">
+        <div class="work-media">
+          <iframe src="https://www.youtube.com/embed/5IVKzsZieCk" title="Work 3" loading="lazy" allowfullscreen></iframe>
+        </div>
+        <div class="work-body"><span class="work-badge video">Video</span><h4>Documentary Edit</h4><p>Long-form Content</p></div>
+      </div>
+      <div class="work-item" data-cat="video">
+        <div class="work-media">
+          <iframe src="https://www.youtube.com/embed/a9d3DHvIyZ4" title="Work 4" loading="lazy" allowfullscreen></iframe>
+        </div>
+        <div class="work-body"><span class="work-badge video">Video</span><h4>Motion Edit</h4><p>After Effects</p></div>
+      </div>
+      <div class="work-item" data-cat="video">
+        <div class="work-media">
+          <iframe src="https://www.youtube.com/embed/f6Bbj89OIgo" title="Work 5" loading="lazy" allowfullscreen></iframe>
+        </div>
+        <div class="work-body"><span class="work-badge video">Video</span><h4>Reel Edit</h4><p>Social Media Reel</p></div>
+      </div>
+      <div class="work-item" data-cat="video">
+        <div class="work-media">
+          <iframe src="https://www.youtube.com/embed/W5VkE0L9u24" title="Work 6" loading="lazy" allowfullscreen></iframe>
+        </div>
+        <div class="work-body"><span class="work-badge video">Video</span><h4>Event Coverage</h4><p>Live Production</p></div>
+      </div>
+      <!-- Design -->
+      <div class="work-item" data-cat="design">
+        <div class="work-media"><img src="images/sunnahloy.jpg.jpeg" alt="Sunnah Loy" loading="lazy"></div>
+        <div class="work-body"><span class="work-badge design">Design</span><h4>Sunnah Loy Brand</h4><p>Brand Identity &amp; Social Kit</p></div>
+      </div>
+      <div class="work-item" data-cat="design">
+        <div class="work-media"><img src="images/bongo1.jpg" alt="Bongo" loading="lazy" onerror="this.src='images/bongo.png'"></div>
+        <div class="work-body"><span class="work-badge design">Design</span><h4>Bongo Content</h4><p>Thumbnail &amp; Artwork</p></div>
+      </div>
+      <!-- Photo / Social -->
+      <div class="work-item" data-cat="photo">
+        <div class="work-media"><img src="images/raihan01.jpg" alt="Raihan Portrait" loading="lazy" onerror="this.src='images/raihan01.png'"></div>
+        <div class="work-body"><span class="work-badge photo">Photo</span><h4>Creative Portrait</h4><p>Photography</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Brands ===== -->
+<section id="brands" class="section alt">
+  <div class="container">
+    <div class="section-head reveal">
+      <div class="eyebrow" data-i18n="brands_ey">Clients &amp; Partners</div>
+      <h2 data-i18n="brands_h">Brands I've Worked With</h2>
+    </div>
+    <div class="marquee reveal">
+      <div class="marquee-track">
+        <div class="brand-chip"><img src="images/bongo.png"    alt="Bongo"></div>
+        <div class="brand-chip"><img src="images/tawhaatv.png" alt="Tawhaa TV"></div>
+        <div class="brand-chip"><img src="images/icb.png"      alt="ICB"></div>
+        <div class="brand-chip"><img src="images/totem.png"    alt="Totem"></div>
+        <div class="brand-chip"><img src="images/mahfil.png"   alt="Mahfil"></div>
+        <div class="brand-chip"><img src="images/kahfkids.png" alt="Kahf Kids"></div>
+        <div class="brand-chip"><img src="images/kahf.png"     alt="Kahf"></div>
+        <div class="brand-chip"><img src="images/ctv.png"      alt="CTV"></div>
+        <div class="brand-chip"><img src="images/jmc.png"      alt="JMC"></div>
+        <div class="brand-chip"><img src="images/channel24.jpg" alt="Channel 24"></div>
+        <!-- duplicate for infinite scroll -->
+        <div class="brand-chip"><img src="images/bongo.png"    alt="Bongo"></div>
+        <div class="brand-chip"><img src="images/tawhaatv.png" alt="Tawhaa TV"></div>
+        <div class="brand-chip"><img src="images/icb.png"      alt="ICB"></div>
+        <div class="brand-chip"><img src="images/totem.png"    alt="Totem"></div>
+        <div class="brand-chip"><img src="images/mahfil.png"   alt="Mahfil"></div>
+        <div class="brand-chip"><img src="images/kahfkids.png" alt="Kahf Kids"></div>
+        <div class="brand-chip"><img src="images/kahf.png"     alt="Kahf"></div>
+        <div class="brand-chip"><img src="images/ctv.png"      alt="CTV"></div>
+        <div class="brand-chip"><img src="images/jmc.png"      alt="JMC"></div>
+        <div class="brand-chip"><img src="images/channel24.jpg" alt="Channel 24"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Achievements ===== -->
+<section id="achievements" class="section">
+  <div class="container">
+    <div class="section-head reveal">
+      <div class="eyebrow" data-i18n="achv_ey">Achievements</div>
+      <h2 data-i18n="achv_h">Recognition &amp; Milestones</h2>
+    </div>
+    <div class="achv reveal" style="max-width:760px;">
+      <div class="slides">
+        <div class="slide current" data-caption="Bongo Digital Platform"><img src="images/bongo1.jpg" alt="Bongo" onerror="this.src='images/bongogift.jpg'"></div>
+        <div class="slide" data-caption="Tawhaa TV Production"><img src="images/tawhaatv.png" alt="Tawhaa TV"></div>
+        <div class="slide" data-caption="Sunnah Loy Campaign"><img src="images/sunnahloy.jpg.jpeg" alt="Sunnah Loy" onerror="this.src='images/Sunnahloy.png'"></div>
+        <div class="slide" data-caption="YouTube Milestone"><img src="images/raihanyoutube.jpg" alt="YouTube"></div>
+      </div>
+      <button class="slide-btn prev">&#8592;</button>
+      <button class="slide-btn next">&#8594;</button>
+      <div class="dots">
+        <button class="active"></button>
+        <button></button>
+        <button></button>
+        <button></button>
+      </div>
+      <div class="caption-bar">
+        <div class="caption-ticker"><span>Bongo Digital Platform</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Packages ===== -->
+<section id="packages" class="section alt">
+  <div class="container">
+    <div class="section-head reveal">
+      <div class="eyebrow" data-i18n="pkg_ey">Packages</div>
+      <h2 data-i18n="pkg_h">Simple, Transparent Pricing</h2>
+      <p data-i18n="pkg_p">All packages include revisions and source files.</p>
+    </div>
+    <div class="packages-grid">
+      <!-- Video -->
+      <div class="package tilt reveal">
+        <div class="package-inner">
+          <div class="pkg-icon"><svg fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><rect x="2" y="6" width="20" height="12" rx="2"/><path d="M10 9l5 3-5 3V9z"/></svg></div>
+          <h3>Video Editing</h3>
+          <div class="price">$30 <small>/ video</small></div>
+          <ul>
+            <li>Cut &amp; color grade</li>
+            <li>Motion titles &amp; lower thirds</li>
+            <li>Background music &amp; SFX</li>
+            <li>2 free revisions</li>
+            <li>Source project files</li>
+          </ul>
+          <a href="#contact" class="btn btn-sm">Get Started</a>
+        </div>
+      </div>
+      <!-- Design -->
+      <div class="package highlight tilt reveal">
+        <div class="pkg-badge">Popular</div>
+        <div class="package-inner">
+          <div class="pkg-icon star"><svg fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg></div>
+          <h3>Design Package</h3>
+          <div class="price">$20 <small>/ design</small></div>
+          <ul>
+            <li>Thumbnail &amp; banner design</li>
+            <li>Logo &amp; brand identity</li>
+            <li>Social media kit</li>
+            <li>3 free revisions</li>
+            <li>All source &amp; PNG files</li>
+          </ul>
+          <a href="#contact" class="btn btn-sm">Get Started</a>
+        </div>
+      </div>
+      <!-- Social -->
+      <div class="package tilt reveal">
+        <div class="package-inner">
+          <div class="pkg-icon"><svg fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path d="M17 8h2a2 2 0 012 2v6a2 2 0 01-2 2h-2v4l-4-4H9a1 1 0 01-1-1v-1"/><path d="M15 4H7a2 2 0 00-2 2v6a2 2 0 002 2h2v4l4-4h2a2 2 0 002-2V6a2 2 0 00-2-2z"/></svg></div>
+          <h3>Social Media</h3>
+          <div class="price">$50 <small>/ month</small></div>
+          <ul>
+            <li>Content calendar &amp; strategy</li>
+            <li>Post design &amp; scheduling</li>
+            <li>10 posts per month</li>
+            <li>Monthly analytics report</li>
+            <li>Community management</li>
+          </ul>
+          <a href="#contact" class="btn btn-sm">Get Started</a>
+        </div>
+      </div>
+      <!-- Full Suite -->
+      <div class="package tilt reveal">
+        <div class="package-inner">
+          <div class="pkg-icon"><svg fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path d="M9 3H5a2 2 0 00-2 2v4m6-6h10a2 2 0 012 2v4M9 3v18m0 0h10a2 2 0 002-2V9M9 21H5a2 2 0 01-2-2V9m0 0h18"/></svg></div>
+          <h3>Full Suite</h3>
+          <div class="price">$120 <small>/ month</small></div>
+          <ul>
+            <li>Video + Design + Social</li>
+            <li>Priority turnaround</li>
+            <li>Dedicated project manager</li>
+            <li>Unlimited revisions</li>
+            <li>Monthly strategy call</li>
+          </ul>
+          <a href="#contact" class="btn btn-sm">Get Started</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Resume ===== -->
+<section id="resume" class="section">
+  <div class="container">
+    <div class="section-head reveal">
+      <div class="eyebrow" data-i18n="resume_ey">Resume</div>
+      <h2 data-i18n="resume_h">Experience &amp; Education</h2>
+    </div>
+    <div class="resume-grid">
+      <div class="reveal">
+        <div class="subhead">Experience</div>
+        <div class="timeline">
+          <div class="exp-item">
+            <span class="timecode">2022 &mdash; Present</span>
+            <h4>Senior Video Editor &amp; Designer</h4>
+            <p>Freelance &mdash; International clients across YouTube, social media, and TV broadcast.</p>
+          </div>
+          <div class="exp-item">
+            <span class="timecode">2021 &mdash; 2022</span>
+            <h4>Video Editor</h4>
+            <p>Tawhaa TV &mdash; Post-production for Islamic educational content platform.</p>
+          </div>
+          <div class="exp-item">
+            <span class="timecode">2020 &mdash; 2021</span>
+            <h4>Graphic Designer &amp; Social Media Manager</h4>
+            <p>Kahf Media &mdash; Brand identity, social content strategy &amp; execution.</p>
+          </div>
+          <div class="exp-item">
+            <span class="timecode">2019 &mdash; 2020</span>
+            <h4>Junior Video Editor</h4>
+            <p>Bongo Digital &mdash; Short-form and long-form content for digital platform.</p>
+          </div>
+        </div>
+      </div>
+      <div class="reveal">
+        <div class="subhead">Education &amp; Certificates</div>
+        <div class="edu-card">
+          <span class="edu-icon">🎓</span>
+          <div>
+            <h4>Bachelor of Arts &mdash; Mass Communication</h4>
+            <p>University of Dhaka</p>
+            <span class="edu-year">2018 &mdash; 2022</span>
+          </div>
+        </div>
+        <div class="edu-card">
+          <span class="edu-icon">🏆</span>
+          <div>
+            <h4>Adobe Certified Professional</h4>
+            <p>Premiere Pro &amp; After Effects</p>
+            <span class="edu-year">2021</span>
+          </div>
+        </div>
+        <div class="edu-card">
+          <span class="edu-icon">📱</span>
+          <div>
+            <h4>Social Media Marketing</h4>
+            <p>Meta (Facebook) Blueprint Certification</p>
+            <span class="edu-year">2022</span>
+          </div>
+        </div>
+        <div style="margin-top:18px;">
+          <a href="images/RAIHAN-CHOWDHURY.pdf" download class="btn ghost btn-sm">
+            <svg fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" style="width:16px;height:16px;"><path stroke-linecap="round" stroke-linejoin="round" d="M4 16v2a2 2 0 002 2h12a2 2 0 002-2v-2M7 10l5 5 5-5M12 15V3"/></svg>
+            Download Full CV
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Contact ===== -->
+<section id="contact" class="section alt">
+  <div class="container">
+    <div class="section-head reveal">
+      <div class="eyebrow" data-i18n="contact_ey">Contact</div>
+      <h2 data-i18n="contact_h">Let's Create Something Great</h2>
+      <p data-i18n="contact_p">Have a project in mind? I'd love to hear about it.</p>
+    </div>
+    <div class="contact-wrap">
+      <!-- Form -->
+      <form class="contact-form reveal" novalidate>
+        <div class="field-group">
+          <label data-i18n="lbl_name">Your Name</label>
+          <input type="text" name="name" data-i18n="ph_name" placeholder="Raihan Chowdhury">
+          <span class="field-error"></span>
+        </div>
+        <div class="field-group">
+          <label data-i18n="lbl_email">Email Address</label>
+          <input type="email" name="email" data-i18n="ph_email" placeholder="hello@example.com">
+          <span class="field-error"></span>
+        </div>
+        <div class="field-group">
+          <label data-i18n="lbl_project">Project Type</label>
+          <select name="project">
+            <option value="" data-i18n-opt="proj_select">Select project type</option>
+            <option value="video" data-i18n-opt="proj_video">Video Editing</option>
+            <option value="design" data-i18n-opt="proj_design">Graphic Design</option>
+            <option value="social" data-i18n-opt="proj_social">Social Media</option>
+            <option value="other" data-i18n-opt="proj_other">Other</option>
+          </select>
+        </div>
+        <div class="field-group">
+          <label data-i18n="lbl_msg">Message</label>
+          <textarea name="message" rows="5" data-i18n="ph_msg" placeholder="Tell me about your project..."></textarea>
+          <span class="field-error"></span>
+        </div>
+        <div class="form-success" style="display:none;">
+          <svg fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+          <span></span>
+        </div>
+        <button type="submit" class="btn" style="width:100%;justify-content:center;">
+          <svg fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M12 19l9 2-9-18-9 18 9-2zm0 0v-8"/></svg>
+          <span data-i18n="lbl_send">Send Message</span>
+        </button>
+      </form>
+
+      <!-- Info -->
+      <div class="contact-side reveal">
+        <h3>Get in Touch</h3>
+        <div class="contact-info-item">
+          <div class="ci-icon"><svg fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg></div>
+          <div><small>Email</small><a href="mailto:deskraihan@gmail.com" class="link">deskraihan@gmail.com</a></div>
+        </div>
+        <div class="contact-info-item">
+          <div class="ci-icon"><svg fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><circle cx="12" cy="11" r="3"/></svg></div>
+          <div><small>Location</small><span>Dhaka, Bangladesh</span></div>
+        </div>
+        <div class="contact-info-item">
+          <div class="ci-icon">
+            <svg viewBox="0 0 24 24" fill="currentColor" style="width:18px;height:18px;"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.125.555 4.12 1.524 5.855L0 24l6.335-1.524A11.954 11.954 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.795 9.795 0 01-5.003-1.373l-.36-.213-3.76.904.92-3.658-.234-.374A9.817 9.817 0 012.182 12C2.182 6.57 6.57 2.182 12 2.182S21.818 6.57 21.818 12 17.43 21.818 12 21.818z"/></svg>
+          </div>
+          <div><small>WhatsApp</small><a href="https://wa.me/8801XXXXXXXXXX" target="_blank" class="link">Message on WhatsApp</a></div>
+        </div>
+
+        <div class="socials">
+          <a href="https://facebook.com/raihan.c.info" target="_blank" class="soc" title="Facebook">
+            <svg viewBox="0 0 24 24" fill="currentColor" style="width:20px;height:20px;"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg>
+          </a>
+          <a href="https://youtube.com" target="_blank" class="soc" title="YouTube">
+            <svg viewBox="0 0 24 24" fill="currentColor" style="width:20px;height:20px;"><path d="M22.54 6.42a2.78 2.78 0 00-1.94-1.94C18.88 4 12 4 12 4s-6.88 0-8.6.48A2.78 2.78 0 001.46 6.42 29 29 0 001 12a29 29 0 00.46 5.58 2.78 2.78 0 001.94 1.94C5.12 20 12 20 12 20s6.88 0 8.6-.48a2.78 2.78 0 001.94-1.94A29 29 0 0023 12a29 29 0 00-.46-5.58z"/><polygon points="9.75 15.02 15.5 12 9.75 8.98 9.75 15.02" fill="white"/></svg>
+          </a>
+          <a href="https://linkedin.com/in/raihandesk" target="_blank" class="soc" title="LinkedIn">
+            <svg viewBox="0 0 24 24" fill="currentColor" style="width:20px;height:20px;"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+          </a>
+          <a href="https://twitter.com/raihanbd26" target="_blank" class="soc" title="Twitter / X">
+            <svg viewBox="0 0 24 24" fill="currentColor" style="width:20px;height:20px;"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+          </a>
+        </div>
+
+        <div class="availability-card">
+          <div class="av-dot"></div>
+          <div>
+            <strong data-i18n="avail_title">Currently Available</strong>
+            <p data-i18n="avail_sub">Open to freelance &amp; full-time opportunities.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Footer ===== -->
+<footer class="site-footer">
+  <div class="container">
+    <div class="foot-top">
+      <div class="foot-brand">
+        <span class="brand"><span>Raihan</span> Chowdhury</span>
+        <p>Video Editor &bull; Graphic Designer &bull; Social Media Expert</p>
+      </div>
+      <div class="foot-links">
+        <a href="#home">Home</a>
+        <a href="#suite">Services</a>
+        <a href="#work">Work</a>
+        <a href="#about">About</a>
+        <a href="#packages">Packages</a>
+        <a href="#resume">Resume</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </div>
+    <div class="foot-row">
+      <p class="tiny">&copy; <span id="yr"></span> Raihan Chowdhury. <span data-i18n="foot_copy">All rights reserved.</span></p>
+      <div class="socials">
+        <a href="https://facebook.com/raihan.c.info" target="_blank" class="soc" style="width:36px;height:36px;">
+          <svg viewBox="0 0 24 24" fill="currentColor" style="width:16px;height:16px;"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg>
+        </a>
+        <a href="https://linkedin.com/in/raihandesk" target="_blank" class="soc" style="width:36px;height:36px;">
+          <svg viewBox="0 0 24 24" fill="currentColor" style="width:16px;height:16px;"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+        </a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- Back to top -->
+<button class="back-top" aria-label="Back to top">
+  <svg fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M5 15l7-7 7 7"/></svg>
+</button>
+
+<script>
+  document.getElementById('yr').textContent = new Date().getFullYear();
+</script>
+<script src="js/script.js"></script>
+</body>
+</html>
